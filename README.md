@@ -1,61 +1,60 @@
-# 📊 Retail Sales Performance Analysis
+📊 Retail Sales Performance Analysis
+📌 Problem Statement
 
-## 📌 Problem Statement
-Retail sales data needed to be analyzed to understand which regions and
-product categories were performing well and which were declining, in
-order to guide business and inventory decisions.
+Retail sales data needed to be analyzed to understand which regions and product categories were performing well and which were declining, in order to guide business and inventory decisions.
 
-## 🎯 Objective
-Analyze retail sales data end-to-end — from raw data cleaning to an
-interactive dashboard — to identify trends, top/bottom performing
-regions and categories, and provide data-backed recommendations.
+🎯 Objective
 
-## 🗂️ Dataset
-- File: `data/raw/retail_sales_raw.csv`
-- Source: Provided during training
-- Rows: 2100 | Columns: 8
+Analyze retail sales data end-to-end, from raw data cleaning to an interactive dashboard, to identify trends, top and bottom performing regions and categories, and provide data-backed recommendations.
 
-## 🛠️ Tools Used
-- **SQL** — data extraction & aggregation
-- **Python (Pandas, Matplotlib, Seaborn)** — cleaning & exploratory data analysis
-- **Power BI** — interactive dashboard
+📊 Dashboard Preview
 
-## 🔄 Project Workflow
-1. Collected and reviewed raw sales data
-2. Wrote SQL queries to aggregate revenue by region and identify top products
-3. Cleaned and explored the data in Python (nulls, duplicates, trends, visualizations)
-4. Built an interactive Power BI dashboard to visualize KPIs and trends
+Retail sales Power BI dashboard
 
-## 🧮 SQL Analysis
-- Calculated total revenue by region
-- Identified top-performing products by profit margin using ranking
-👉 [View SQL file](./SQL/sales_analysis_queries.sql)
+📂 Download the .pbix file
 
-## 🐍 Python Analysis
-- Cleaned the raw dataset (handled missing values and duplicates)
-- Explored sales trends and category performance with visualizations
-👉 [View notebook](./Python/data_cleaning_eda.ipynb)
+🗂️ Dataset
+File: data/raw/retail_sales_raw.csv
+Source: Provided during training
+Rows: 2,100 | Columns: 8
+🛠️ Tools Used
+SQL: data extraction and aggregation
+Python (Pandas, Matplotlib, Seaborn): cleaning and exploratory data analysis
+Power BI: interactive dashboard
+🔄 Project Workflow
+Collected and reviewed raw sales data
+Wrote SQL queries to aggregate revenue by region and identify top products
+Cleaned and explored the data in Python (nulls, duplicates, trends, visualizations)
+Built an interactive Power BI dashboard to visualize KPIs and trends
+🧮 SQL Analysis
+Calculated total revenue by region
+Identified top-performing products by profit margin using ranking
 
-## 📊 Power BI Dashboard
-![Power BI Dashboard](./Images/dashboard_overview.png)
+👉 View SQL file
 
-📂 [Download the .pbix file](./PowerBI/Sales_Dashboard.pbix)
+🐍 Python Analysis
+Cleaned the raw dataset (handled missing values and duplicates)
+Explored sales trends and category performance with visualizations
 
-## 💡 Key Insights
--Revenue is customer-concentrated: the top 10 customers (of 70 identified) drive 41% of total revenue — a retention risk if any are lost.
--Repeat purchase rate is low, at 8.6% — most customers in this window bought only once, reinforcing the concentration risk above.
--Products are broadly spread: the top 10 products account for only ~20% of revenue, so this isn't a single-hero-product business.
--Revenue is heavily UK-concentrated (89%), with Norway a distant second — worth flagging as either an intentional market focus or an unexplored growth gap.
+👉 View notebook
 
-## ✅ Business Recommendations
--Build a retention program targeting top customers (top 10 = 41% of revenue)
--Investigate why repeat purchase rate is low (8.6%)
--Push guest checkouts to create accounts (26% currently untracked)
--Decide if UK-heavy revenue (89%) is intentional or a growth gap
--Keep marketing spend spread across products, not concentrated on a few
+💡 Key Insights
+Revenue is customer-concentrated: the top 10 customers (of 70 identified) drive 41% of total revenue, a retention risk if any are lost.
+Repeat purchase rate is low, at 8.6%. Most customers in this window bought only once, reinforcing the concentration risk above.
+Products are broadly spread: the top 10 products account for only ~20% of revenue, so this isn't a single-hero-product business.
+Revenue is heavily UK-concentrated (89%), with Norway a distant second. This is worth flagging as either an intentional market focus or an unexplored growth gap.
+✅ Business Recommendations
+Build a retention program targeting top customers (top 10 = 41% of revenue).
+Investigate why the repeat purchase rate is low (8.6%).
+Push guest checkouts to create accounts (26% currently untracked).
+Decide whether UK-heavy revenue (89%) is intentional or a growth gap.
+Keep marketing spend spread across products, not concentrated on a few.
+🚀 Future Improvements
+Automate dashboard refresh with scheduled data updates
+Expand analysis with customer segmentation
+📬 Contact
 
-## 🚀 Future Improvements
-- Automate dashboard refresh with scheduled data updates
+Kartik Dogra | LinkedIn | kartikdogra229720@gmail.com
 - Expand analysis with customer segmentation
 
 ## 📬 Contact
